@@ -20,7 +20,7 @@ function Home() {
         <h2>لیست صنوف</h2>
         <Row className="row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 gy-4 py-3">
           {articles.map((article) => (
-            <Col>
+            <Col key={article.id}>
               <ArticleItem {...article} />
             </Col>
           ))}

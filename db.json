@@ -5,8 +5,8 @@
       "title": "عنوان مقاله اول",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
       "image": "http://dl.next1code.ir/images/react/article1.webp",
-      "readingTime": "8",
-      "category": "هوش منصوعی",
+      "readingTime": "9",
+      "category": "رابط کاربری",
       "writter": "علی رضا دانشیار"
     },
     {
@@ -23,9 +23,9 @@
       "title": "عنوان مقاله سوم",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
       "image": "http://dl.next1code.ir/images/react/article3.webp",
-      "readingTime": "5",
-      "category": "طراحی وب",
-      "writter": "سحر میرزایی"
+      "readingTime": "11",
+      "category": "طراحی  وب",
+      "writter": "محمد قربانی"
     },
     {
       "id": "4",
@@ -62,15 +62,6 @@
       "readingTime": "21",
       "category": "گرافیک دیزاین",
       "writter": "علی رضا "
-    },
-    {
-      "id": "8",
-      "title": "عنوان مقاله هشتم",
-      "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
-      "image": "http://dl.next1code.ir/images/react/article8.webp",
-      "readingTime": "9",
-      "category": "برنامه نویسی",
-      "writter": "حسین بخش "
     }
   ]
 }
