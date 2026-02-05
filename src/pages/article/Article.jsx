@@ -1,7 +1,7 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 import { Button, Col, Container, Row } from "react-bootstrap";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams, Link } from "react-router-dom";
 import Swal from "sweetalert2";
 
 import { BsPencilSquare } from "react-icons/bs";
@@ -43,6 +43,11 @@ function Article() {
     });
   };
 
+  // const editHandler = (id) => {
+  //   console.log(id);
+  //   navigate(`/edit-article/${articleId}`);
+  // };
+
   return (
     <>
       <MyNavbar />
@@ -76,10 +81,12 @@ function Article() {
                   <MdDelete size="20px" />
                   حذف مقاله
                 </Button>
-                <Button variant="outline-success">
-                  <MdOutlineEditCalendar size="20px" />
-                  ویرایش مقاله
-                </Button>
+                <Link to={`../edit-article/${articleId}`}>
+                  <Button variant="outline-success">
+                    <MdOutlineEditCalendar size="20px" />
+                    ویرایش مقاله
+                  </Button>
+                </Link>
               </div>
             </div>
           </Col>
