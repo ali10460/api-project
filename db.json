@@ -4,7 +4,7 @@
       "id": "1",
       "title": "عنوان مقاله اول ",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
-      "image": "http://dl.next1code.ir/images/react/article1.webp",
+      "image": "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg",
       "readingTime": "22",
       "category": "رابط کاربری",
       "writter": "علی هاشمی"
@@ -13,7 +13,7 @@
       "id": "2",
       "title": "عنوان مقاله دوم",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
-      "image": "http://dl.next1code.ir/images/react/article2.webp",
+      "image": "https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg",
       "readingTime": "11",
       "category": "رابط کاربری",
       "writter": "هادی همدرد"
@@ -22,7 +22,7 @@
       "id": "3",
       "title": "عنوان مقاله سوم",
       "desc": "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است ",
-      "image": "http://dl.next1code.ir/images/react/article3.webp",
+      "image": "https://images.pexels.com/photos/34803973/pexels-photo-34803973.jpeg",
       "readingTime": "11",
       "category": "طراحی  وب",
       "writter": "محمد قربانی"
@@ -31,7 +31,7 @@
       "id": "4",
       "title": "عنوان مقاله چهارم",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
-      "image": "http://dl.next1code.ir/images/react/article4.webp",
+      "image": "https://images.pexels.com/photos/11035543/pexels-photo-11035543.jpeg",
       "readingTime": "12",
       "category": "امنیت سایبری",
       "writter": "احمد ناجی"
@@ -40,7 +40,7 @@
       "id": "5",
       "title": "عنوان مقاله پنجم",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
-      "image": "http://dl.next1code.ir/images/react/article5.webp",
+      "image": "https://images.pexels.com/photos/34804011/pexels-photo-34804011.jpeg",
       "readingTime": "3",
       "category": "دیتا ساینس",
       "writter": "بصیر ناجی"
@@ -49,8 +49,8 @@
       "id": "6",
       "title": "عنوان مقاله ششم",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
-      "image": "http://dl.next1code.ir/images/react/article6.webp",
-      "readingTime": "8",
+      "image": "https://images.pexels.com/photos/17279851/pexels-photo-17279851.jpeg",
+      "readingTime": "10",
       "category": "طراحی UX and UI",
       "writter": "نماینده"
     },
@@ -58,7 +58,7 @@
       "id": "7",
       "title": "عنوان مقاله هفتم",
       "desc": "این مقاله درباره هوش منصوعی است که ساعاتی قبل در بازار صنعت آمریکا و اروپا ایجاد شده است",
-      "image": "http://dl.next1code.ir/images/react/article7.webp",
+      "image": "https://images.pexels.com/photos/34804024/pexels-photo-34804024.jpeg",
       "readingTime": "21",
       "category": "گرافیک دیزاین",
       "writter": "علی رضا "
@@ -69,8 +69,9 @@
       "desc": "این یک مقاله در باره هوش مصنوعی است که در ساعاتی قبل در بازار آمریکا و اروپا نشر گردید",
       "writter": "سحر میرزایی",
       "category": "گسترش کالا های عروسی",
-      "image": "http://dl.next1code.ir/images/react/article8.webp",
+      "image": "https://images.pexels.com/photos/34803981/pexels-photo-34803981.jpeg",
       "readingTime": "26"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
